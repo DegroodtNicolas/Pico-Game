@@ -1,0 +1,66 @@
+export default {
+  fr: {
+    title: 'Top Ten',
+    description: 'Un chiffre secret de 1 à 10, un thème, et le Cap\'ten doit vous classer.',
+    rules: [
+      'Chaque joueur reçoit secrètement un chiffre de 1 à 10.',
+      'Un thème indique une situation et une échelle d\'intensité.',
+      'Chaque joueur invente une réponse adaptée à son chiffre.',
+      'Le Cap\'ten écoute les réponses et essaie de classer les joueurs du plus petit au plus grand chiffre.',
+      'Les chiffres sont révélés dans l\'ordre annoncé.',
+      'Le but est d\'obtenir une suite croissante.',
+      'Aucune comptabilisation des points.',
+    ],
+    theme: {
+      label: 'Thème',
+      scale: 'Échelle',
+      low: '1 = {text}',
+      high: '10 = {text}',
+      another: 'Autre thème',
+      deal: 'Distribuer les chiffres',
+    },
+    secret: { yourNumber: 'Ton chiffre' },
+    answers: {
+      title: 'À vous de répondre !',
+      text: 'Chacun répond à voix haute selon son chiffre. Le Cap\'ten classe les joueurs du plus petit au plus grand.',
+      reveal: 'Révéler les chiffres',
+    },
+    reveal: {
+      title: 'Révélation',
+      hint: 'Touche un joueur dans l\'ordre annoncé par le Cap\'ten.',
+      hidden: 'Touche pour révéler',
+    },
+  },
+  en: {
+    title: 'Top Ten',
+    description: 'A secret number from 1 to 10, a theme, and the Cap\'ten must rank you.',
+    rules: [
+      'Each player secretly receives a number from 1 to 10.',
+      'A theme gives a situation and an intensity scale.',
+      'Each player makes up an answer that fits their number.',
+      'The Cap\'ten listens to the answers and tries to rank players from the lowest to the highest number.',
+      'Numbers are revealed in the announced order.',
+      'The goal is to get an increasing sequence.',
+      'No points are counted.',
+    ],
+    theme: {
+      label: 'Theme',
+      scale: 'Scale',
+      low: '1 = {text}',
+      high: '10 = {text}',
+      another: 'Another theme',
+      deal: 'Deal the numbers',
+    },
+    secret: { yourNumber: 'Your number' },
+    answers: {
+      title: 'Time to answer!',
+      text: 'Everyone answers out loud according to their number. The Cap\'ten ranks the players from lowest to highest.',
+      reveal: 'Reveal the numbers',
+    },
+    reveal: {
+      title: 'Reveal',
+      hint: 'Tap a player in the order announced by the Cap\'ten.',
+      hidden: 'Tap to reveal',
+    },
+  },
+};

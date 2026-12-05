@@ -1,0 +1,137 @@
+[
+  {
+    "id": "spider-in-bed",
+    "text": {
+      "fr": "Tu trouves une araignée dans ton lit. Comment réagis-tu ?",
+      "en": "You find a spider in your bed. How do you react?"
+    },
+    "low": { "fr": "Calme absolu.", "en": "Completely calm." },
+    "high": { "fr": "Panique totale.", "en": "Total panic." }
+  },
+  {
+    "id": "late-excuse",
+    "text": {
+      "fr": "Invente une excuse pour arriver en retard au travail.",
+      "en": "Invent an excuse for being late to work."
+    },
+    "low": { "fr": "Très crédible.", "en": "Very believable." },
+    "high": { "fr": "Complètement absurde.", "en": "Completely absurd." }
+  },
+  {
+    "id": "bad-news-best-friend",
+    "text": {
+      "fr": "Tu dois annoncer une mauvaise nouvelle à ton meilleur ami. Comment t'y prends-tu ?",
+      "en": "You have to break bad news to your best friend. How do you do it?"
+    },
+    "low": { "fr": "Très délicatement.", "en": "Very gently." },
+    "high": { "fr": "De la pire manière possible.", "en": "In the worst possible way." }
+  },
+  {
+    "id": "burnt-dinner",
+    "text": {
+      "fr": "Tu as complètement raté le dîner que tu devais servir à des invités. Que dis-tu ?",
+      "en": "You completely ruined the dinner you were serving to guests. What do you say?"
+    },
+    "low": { "fr": "Tu assumes avec humour.", "en": "You own it with humour." },
+    "high": { "fr": "Tu accuses tout le monde sauf toi.", "en": "You blame everyone but yourself." }
+  },
+  {
+    "id": "karaoke-night",
+    "text": {
+      "fr": "On te tend le micro au karaoké. Comment te comportes-tu ?",
+      "en": "Someone hands you the karaoke mic. How do you behave?"
+    },
+    "low": { "fr": "Tu te caches sous la table.", "en": "You hide under the table." },
+    "high": { "fr": "Tu te prends pour une rock star.", "en": "You act like a rock star." }
+  },
+  {
+    "id": "wrong-gift",
+    "text": {
+      "fr": "Tu reçois un cadeau que tu détestes. Quelle est ta réaction ?",
+      "en": "You receive a gift you hate. What is your reaction?"
+    },
+    "low": { "fr": "Sourire poli et sincère.", "en": "Polite, sincere smile." },
+    "high": { "fr": "Grimace impossible à cacher.", "en": "Impossible-to-hide grimace." }
+  },
+  {
+    "id": "alarm-clock",
+    "text": {
+      "fr": "Ton réveil sonne un lundi matin. Quelle est ton humeur ?",
+      "en": "Your alarm rings on a Monday morning. What is your mood?"
+    },
+    "low": { "fr": "Frais et motivé.", "en": "Fresh and motivated." },
+    "high": { "fr": "Prêt à tout abandonner.", "en": "Ready to quit everything." }
+  },
+  {
+    "id": "surprise-party",
+    "text": {
+      "fr": "Tu rentres chez toi et tu découvres une fête surprise. Comment réagis-tu ?",
+      "en": "You get home and find a surprise party. How do you react?"
+    },
+    "low": { "fr": "Tu restes de marbre.", "en": "You stay stone-faced." },
+    "high": { "fr": "Tu cries et tu pleures de joie.", "en": "You scream and cry with joy." }
+  },
+  {
+    "id": "spicy-food",
+    "text": {
+      "fr": "Tu goûtes un plat bien trop épicé. Comment le montres-tu ?",
+      "en": "You taste a dish that is way too spicy. How do you show it?"
+    },
+    "low": { "fr": "Aucune réaction visible.", "en": "No visible reaction." },
+    "high": { "fr": "Scène dramatique digne d'un film.", "en": "Movie-worthy dramatic scene." }
+  },
+  {
+    "id": "lost-keys",
+    "text": {
+      "fr": "Tu ne retrouves plus tes clés alors que tu es en retard. Que fais-tu ?",
+      "en": "You can't find your keys and you are late. What do you do?"
+    },
+    "low": { "fr": "Tu cherches méthodiquement.", "en": "You search methodically." },
+    "high": { "fr": "Tu retournes toute la maison.", "en": "You turn the whole house upside down." }
+  },
+  {
+    "id": "secret-spill",
+    "text": {
+      "fr": "Tu dois garder un secret. À quel point es-tu tenté de le révéler ?",
+      "en": "You have to keep a secret. How tempted are you to spill it?"
+    },
+    "low": { "fr": "Tombe dans un puits.", "en": "Locked in a vault." },
+    "high": { "fr": "Tout le monde le sait en 5 minutes.", "en": "Everyone knows within 5 minutes." }
+  },
+  {
+    "id": "diy-skills",
+    "text": {
+      "fr": "Tu dois monter un meuble en kit. Quel est ton niveau de bricoleur ?",
+      "en": "You have to assemble flat-pack furniture. How good a handyman are you?"
+    },
+    "low": { "fr": "Un vrai désastre.", "en": "Total disaster." },
+    "high": { "fr": "Un pro du bricolage.", "en": "A DIY pro." }
+  },
+  {
+    "id": "public-speaking",
+    "text": {
+      "fr": "Tu dois improviser un discours devant cent personnes. Comment te sens-tu ?",
+      "en": "You must improvise a speech in front of a hundred people. How do you feel?"
+    },
+    "low": { "fr": "Dans ton élément.", "en": "In your element." },
+    "high": { "fr": "Terrorisé.", "en": "Terrified." }
+  },
+  {
+    "id": "ghost-story",
+    "text": {
+      "fr": "Tu entends un bruit étrange dans la maison la nuit. Quelle est ta réaction ?",
+      "en": "You hear a strange noise in the house at night. What is your reaction?"
+    },
+    "low": { "fr": "Tu te rendors.", "en": "You go back to sleep." },
+    "high": { "fr": "Tu appelles la police.", "en": "You call the police." }
+  },
+  {
+    "id": "diet-cheat",
+    "text": {
+      "fr": "Il reste une part de gâteau et tu es au régime. Que fais-tu ?",
+      "en": "There is one slice of cake left and you are on a diet. What do you do?"
+    },
+    "low": { "fr": "Tu résistes sans effort.", "en": "You resist effortlessly." },
+    "high": { "fr": "Tu la dévores avant que personne ne voie.", "en": "You devour it before anyone sees." }
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "name": "party-games-offline",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Offline-first PWA bundling pass-the-phone party games (Top Ten, Impostor, ...)",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --host",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "check:dist": "node scripts/check-dist.mjs",
+    "verify": "npm test && npm run build && npm run check:dist",
+    "icons": "node scripts/generate-icons.mjs"
+  },
+  "devDependencies": {
+    "jsdom": "^24.1.3",
+    "vite": "^5.4.11",
+    "vitest": "^2.1.8"
+  }
+}

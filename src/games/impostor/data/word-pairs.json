@@ -1,0 +1,7 @@
+[
+  {
+    "id": "beach-mountain",
+    "majority": { "fr": "Plage", "en": "Beach" },
+    "minority": { "fr": "Montagne", "en": "Mountain" }
+  }
+]
